@@ -8,8 +8,6 @@
 ### Simon
 * PublicShareOwnerControl
 ### Amir
-* StockProvider
+* Provider + Requester
 ### Peter
 * Broker
-### Mads
-* Requester + Tobin Taxer
